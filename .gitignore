@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+client/build/
+client/.dart_tool/
+client/.pub/
+client/.pub-cache/
+
+# IDE files (optional, but good to ignore usually, but user said ONLY dependencies)
+# logic: user might want .vscode committed? "only the dependencies".
+# I'll ignore artifacts primarily.
+
+# Generated files
+.DS_Store
+*.log
